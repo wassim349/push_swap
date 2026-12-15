@@ -1,11 +1,9 @@
 # push_swap — Checklist
 
-> Cocher `[x]` au fur et à mesure. Mettre son prénom à côté d'une tâche quand on la prend.
-
 ## 1. Setup
-- [ ] Makefile : `$(NAME)`, `all`, `clean`, `fclean`, `re`, flags `-Wall -Wextra -Werror`, pas de relink
-- [ ] Intégrer la libft (et ft_printf si besoin)
-- [ ] Header `push_swap.h` + structure des piles (liste chaînée ou tableau)
+- [x] Makefile : `$(NAME)`, `all`, `clean`, `fclean`, `re`, flags `-Wall -Wextra -Werror`, pas de relink
+- [x] Intégrer la libft (et ft_printf si besoin)
+- [x] Header `push_swap.h` + structure des piles (linked list et ajout du makefile link au makefile de printf et libft)
 
 ## 2. Parsing
 - [ ] Accepter `./push_swap 3 2 1` et `./push_swap "3 2 1"`
