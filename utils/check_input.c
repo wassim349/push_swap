@@ -6,9 +6,11 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 01:33:22 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 02:02:31 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 02:13:40 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 int	is_num(char *arg)
 {

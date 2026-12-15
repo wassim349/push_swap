@@ -6,9 +6,11 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 23:41:16 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 00:01:39 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 02:13:15 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 void	print_error(t_stack **a, t_stack **b)
 {

@@ -1,7 +1,7 @@
 NAME = libpushswap.a
 
 CC = cc -Wall -Wextra -Werror
-SRCS = push_swap.c create_stack.c
+SRCS = push_swap.c create_stack.c check_input.c utils.c
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)

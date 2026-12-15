@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 17:11:37 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 00:43:02 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 02:17:02 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,8 @@ typedef struct	s_stack
 	struct s_stack	*next;
 }	t_stack;
 
-t_stack	*new_node(int n);
+int		check_input(char **args);
+int		ft_strcmp(char s1, char s2);
 t_stack	*create_stack(int ac, char **av);
-void	add_back(t_stack **stack, t_stack *new);
+long	ft_atoi(const char *str);
 void	print_error(t_stack **a, t_stack **b);

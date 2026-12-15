@@ -6,9 +6,11 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 00:39:59 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/15 02:13:33 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "push_swap.h"
 
 t_stack	*new_node(int n)
 {
