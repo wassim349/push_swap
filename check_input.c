@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 01:33:22 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 19:23:12 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/17 00:18:15 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,13 +21,12 @@ int	is_num(char *arg)
 		i++;
 	if (!arg[i])
 		return (0);
-	else
+	while (arg[i])
 	{
-		while (arg[i] >= '0' && arg[i] <= '9')
-			i++;
+		if (arg[i] < '0' || arg[i] > '9')
+			return (0);
+		i++;
 	}
-	if (arg[i] && (arg[i] < '0' && arg[i] > '9'))
-		return (0);
 	return (1);
 }
 
@@ -42,7 +41,7 @@ int	check_double(char **args)
 		j = i + 1;
 		while (args[j])
 		{
-			if (ft_strcmp(args[i], args[j]) == 0)
+			if (ft_atol(args[i]) == ft_atol(args[j]))
 				return (1);
 			j++;
 		}
@@ -53,16 +52,20 @@ int	check_double(char **args)
 
 int	check_input(char **args)
 {
-	int	i;
+	int		i;
+	long	n;
 
 	i = 1;
 	while (args[i])
 	{
 		if (!is_num(args[i]))
 			return (0);
+		n = ft_atol(args[i]);
+		if (n > INT_MAX || n < INT_MIN)
+			return (0);
 		i++;
 	}
-	if (check_double(args) || !args[1][0])
+	if (check_double(args))
 		return (0);
 	return (1);
 }

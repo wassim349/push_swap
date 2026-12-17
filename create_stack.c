@@ -3,58 +3,57 @@
 /*                                                        :::      ::::::::   */
 /*   create_stack.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 02:13:33 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 00:19:21 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-t_stack	*new_node(int n)
+t_node	*new_node(int n)
 {
-	t_stack	stack;
+	t_node	*node;
 
-	stack = malloc(sizeof(t_stack));
-	if (!stack)
+	node = malloc(sizeof(t_node));
+	if (!node)
 		return (NULL);
-	stack->value = n;
-	stack->index = 0;
-	stack->next = NULL;
-	return (stack);
+	node->value = n;
+	node->index = 0;
+	node->next = NULL;
+	return (node);
 }
 
-void	add_back(t_stack **stack, t_stack *new)
+void	add_back(t_node **stack, t_node *new)
 {
-	t_stack	*current;
+	t_node	*current;
 
 	if (!new)
 		return ;
 	if (!*stack)
-		*stack = new;
-	else
 	{
-		current = *stack;
-		while (current->next)
-			current = current->next;
-		current->next = new;
+		*stack = new;
+		return ;
 	}
+	current = *stack;
+	while (current->next)
+		current = current->next;
+	current->next = new;
 }
 
-t_stack	*create_stack(int ac, char **av)
+t_node	*create_stack(int ac, char **av)
 {
-	t_stack		*stack_a;
-	t_stack		*node;
-	long 		n;
-	int			i;
+	t_node	*stack_a;
+	t_node	*node;
+	long	n;
+	int		i;
 
 	stack_a = NULL;
-	n = 0;
 	i = 1;
 	while (i < ac)
 	{
-		n = ft_atoi(av[i]);
+		n = ft_atol(av[i]);
 		if (n < INT_MIN || n > INT_MAX)
 			print_error(&stack_a, NULL);
 		node = new_node((int)n);

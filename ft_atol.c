@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   utils.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 01:27:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/15 02:14:12 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/16 23:49:52 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-long	ft_atoi(const char *str)
+long	ft_atol(const char *str)
 {
 	int		sign;
 	int		i;

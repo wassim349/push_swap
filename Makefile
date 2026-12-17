@@ -1,19 +1,19 @@
-NAME = libpushswap.a
+NAME		= push_swap
+CC			= cc
+CFLAGS		= -Wall -Wextra -Werror
 
-CC = cc -Wall -Wextra -Werror
-CFLAGS = -Wall -Wextra -Werror
+LIBFT_DIR	= libft
+LIBFT		= $(LIBFT_DIR)/libft.a
+INCLUDES	= -I . -I $(LIBFT_DIR)
 
-LIBFT_DIR = libft
-LIBFT = $(LIBFT_DIR)/libft.a
-
-INCLUDES = -I . -I $(LIBFT_DIR)
-SRCS = push_swap.c create_stack.c check_input.c utils.c
-OBJS = $(SRCS:.c=.o)
+SRCS		= check_input.c compute_disorder.c create_stack.c error.c ft_atol.c push_swap.c strategy.c \
+			 utils_stack.c swap.c push.c
+OBJS		= $(SRCS:.c=.o)
 
 all: $(NAME)
 
 $(NAME): $(LIBFT) $(OBJS)
-	ar rcs $@ $^
+	$(CC) $(CFLAGS) $(OBJS) $(LIBFT) -o $(NAME)
 
 $(LIBFT):
 	$(MAKE) -C $(LIBFT_DIR)
@@ -23,11 +23,11 @@ $(LIBFT):
 
 clean:
 	$(MAKE) -C $(LIBFT_DIR) clean
-	@rm -f $(OBJS)
+	rm -f $(OBJS)
 
 fclean: clean
-	$(MAKE) -C $(LIBFT_DIR) clean
-	@rm -f $(NAME)
+	$(MAKE) -C $(LIBFT_DIR) fclean
+	rm -f $(NAME)
 
 re: fclean all
 
