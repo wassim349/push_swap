@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 05:31:07 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 05:43:56 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/17 05:46:58 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	push(t_node **src, t_node **dest)
 		return ;
 	node = *src; // node = 1er node de src
 	*src = node->next; // src commence au suivant
-	node->next = dest;
+	node->next = *dest;
 	*dest = node;
 }
 

@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:16:39 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 00:17:18 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/17 05:46:34 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,7 @@ void	run_algo(t_node **a, t_node **b, int strategy)
 {
 	double	disorder;
 
+	(void)b;
 	if (strategy == STRATEGY_ADAPTIVE)
 	{
 		disorder = compute_disorder(*a);
@@ -39,10 +40,10 @@ void	run_algo(t_node **a, t_node **b, int strategy)
 		else
 			strategy = STRATEGY_COMPLEX;
 	}
-	if (strategy == STRATEGY_SIMPLE)
-		algo_simple(a, b);
-	else if (strategy == STRATEGY_MEDIUM)
-		algo_medium(a, b);
-	else
-		algo_complex(a, b);
+// 	if (strategy == STRATEGY_SIMPLE)
+// 		algo_simple(a, b);
+// 	else if (strategy == STRATEGY_MEDIUM)
+// 		algo_medium(a, b);
+// 	else
+// 		algo_complex(a, b);
 }
