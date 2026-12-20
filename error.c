@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   error.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:19:31 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 03:10:45 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/18 21:34:14 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 void	free_stack(t_node **stack)
 {
-	t_node *next;
+	t_node	*next;
 
 	if (stack == NULL)
 		return ;

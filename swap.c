@@ -3,19 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 03:14:35 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 05:31:00 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/18 21:37:03 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void swap(t_node **stack)
+void	swap(t_node **stack)
 {
-	t_node *one;
-	t_node *two;
+	t_node	*one;
+	t_node	*two;
 
 	// if (!stack || !(*stack)->next)
 	// 	return ;

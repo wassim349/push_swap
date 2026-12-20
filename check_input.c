@@ -3,14 +3,28 @@
 /*                                                        :::      ::::::::   */
 /*   check_input.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 01:33:22 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/17 00:18:15 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/18 21:43:11 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+int	is_sorted(t_node *stack)
+{
+	t_node	*tmp;
+
+	tmp = stack;
+	while (tmp->next)
+	{
+		if (tmp->value > tmp->next->value)
+			return (0);
+		tmp = tmp->next;
+	}
+	return (1);
+}
 
 int	is_num(char *arg)
 {
