@@ -3,14 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   create_stack.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/17 00:19:21 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/23 18:04:58 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+void	give_index(t_node **stack_a)
+{
+	
+}
 
 t_node	*new_node(int n)
 {
@@ -62,5 +67,6 @@ t_node	*create_stack(int ac, char **av)
 		add_back(&stack_a, node);
 		i++;
 	}
+	give_index(stack_a);
 	return (stack_a);
 }

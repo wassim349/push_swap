@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/20 16:48:24 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 19:24:12 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,10 +42,7 @@ int	main(int ac, char **av)
 	// 	stack_a = stack_a->next;
 	// }
 	if (!is_sorted(stack_a))
-	{
-		get_strategy();
-		run_algo();
-	}
+		run_algo(stack_a, stack_b, get_strategy(stack_a));
 	free_stack(&stack_a);
 	free_stack(&stack_b);
 	return (0);

@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   strategy.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:16:39 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 05:46:34 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/21 19:21:56 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	get_strategy(char  *arg)
+int	get_strategy(char *arg)
 {
 	if (ft_strncmp(arg, "--adaptive", 11) == 0)
 		return (STRATEGY_ADAPTIVE);
@@ -29,7 +29,6 @@ void	run_algo(t_node **a, t_node **b, int strategy)
 {
 	double	disorder;
 
-	(void)b;
 	if (strategy == STRATEGY_ADAPTIVE)
 	{
 		disorder = compute_disorder(*a);
@@ -40,10 +39,10 @@ void	run_algo(t_node **a, t_node **b, int strategy)
 		else
 			strategy = STRATEGY_COMPLEX;
 	}
-// 	if (strategy == STRATEGY_SIMPLE)
-// 		algo_simple(a, b);
-// 	else if (strategy == STRATEGY_MEDIUM)
-// 		algo_medium(a, b);
-// 	else
-// 		algo_complex(a, b);
+	if (strategy == STRATEGY_SIMPLE)
+		simple_algo(a, b);
+	else if (strategy == STRATEGY_MEDIUM)
+		medium_algo(a, b);
+	else if (strategy == STRATEGY_COMPLEX)
+		complex_algo(a, b);
 }
