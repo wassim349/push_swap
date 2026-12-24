@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 17:11:37 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/20 17:50:59 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 15:52:29 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,16 @@ typedef enum e_strategy
 	STRATEGY_MEDIUM,
 	STRATEGY_COMPLEX,
 }	t_strategy;
+
+
+// typedef enum c_bench
+// {
+// 	int	ra;
+// 	int	rb;
+// 	int rr;
+
+// }
+
 
 int		is_num(char *arg);
 int		check_double(char **args);

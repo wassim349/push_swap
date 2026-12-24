@@ -3,27 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/23 20:59:26 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 15:55:36 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-int	stack_size(t_node *node)
-{
-	int	count;
-
-	count = 0;
-	while (node)
-	{
-		count++;
-		node->next;
-	}
-	return (count);
-}
 
 void algo_simple(t_node **a, t_node **b)
 {
