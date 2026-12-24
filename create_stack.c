@@ -6,15 +6,36 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/23 18:04:58 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 15:37:16 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	give_index(t_node **stack_a)
+void	give_index(t_node **stack, int size)
 {
-	
+	t_node	*current;
+	t_node	*max_node;
+	int		max_value;
+
+	while (size > 0)
+	{
+		current = stack;
+		max_node = NULL;
+		max_value = INT_MIN;
+		while (current)
+		{
+			if (current->index == 0 && current->value >= max_value)
+			{
+				max_value = current->value;
+				max_node = current;
+			}
+			current = current->next;
+		}
+		if (max_node)
+			max_node->index = size;
+		size--;
+	}
 }
 
 t_node	*new_node(int n)
@@ -49,24 +70,24 @@ void	add_back(t_node **stack, t_node *new)
 
 t_node	*create_stack(int ac, char **av)
 {
-	t_node	*stack_a;
+	t_node	*stack;
 	t_node	*node;
 	long	n;
 	int		i;
 
-	stack_a = NULL;
+	stack = NULL;
 	i = 1;
 	while (i < ac)
 	{
 		n = ft_atol(av[i]);
 		if (n < INT_MIN || n > INT_MAX)
-			print_error(&stack_a, NULL);
+			print_error(&stack, NULL);
 		node = new_node((int)n);
 		if (!node)
-			print_error(&stack_a, NULL);
-		add_back(&stack_a, node);
+			print_error(&stack, NULL);
+		add_back(&stack, node);
 		i++;
 	}
-	give_index(stack_a);
-	return (stack_a);
+	give_index(stack, ft_lstsize(stack));
+	return (stack);
 }
