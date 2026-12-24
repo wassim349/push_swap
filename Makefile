@@ -7,7 +7,7 @@ LIBFT		= $(LIBFT_DIR)/libft.a
 INCLUDES	= -I . -I $(LIBFT_DIR)
 
 SRCS		= check_input.c compute_disorder.c create_stack.c error.c ft_atol.c push_swap.c strategy.c \
-			 utils_stack.c swap.c push.c main.c
+			 utils_stack.c swap.c push.c rotate.c rev_rot.c complex.c medium.c simple.c main.c
 OBJS		= $(SRCS:.c=.o)
 
 all: $(NAME)
