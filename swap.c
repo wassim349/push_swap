@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 03:14:35 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/18 21:37:03 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 16:46:42 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,8 @@ void	swap(t_node **stack)
 	t_node	*one;
 	t_node	*two;
 
-	// if (!stack || !(*stack)->next)
-	// 	return ;
+	if (!stack || !(*stack)->next)
+		return ;
 	one = *stack;
 	two = one->next;
 	one->next = two->next;
@@ -37,6 +37,7 @@ void	sb(t_node **b)
 	swap(b);
 	ft_putstr_fd("sb\n", 1);
 }
+
 void	ss(t_node **a, t_node **b)
 {
 	swap(a);

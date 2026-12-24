@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 17:47:09 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/20 17:49:23 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 16:49:00 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,8 +31,10 @@ void	rev_rotate(t_node **stack)
 	(*stack)->next = first;
 	last->next = NULL;
 }
-// first = premier noeud, temp est positionné au dernier noeud et on place last sur l'avant dernier noeud.
-// On fait pointer la stack sur temp et on le relie a first puis on detache last de temp.
+// first = premier noeud, temp est positionné au dernier noeud
+// et on place last sur l'avant dernier noeud.
+// On fait pointer la stack sur temp et on le relie a first
+//puis on detache last de temp.
 
 void	rra(t_node **a)
 {
@@ -45,6 +47,7 @@ void	rrb(t_node **b)
 	rev_rotate(b);
 	ft_putstr_fd("rrb\n", 1);
 }
+
 void	rrr(t_node **a, t_node **b)
 {
 	rev_rotate(a);

@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_print_numbers.c                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 02:37:19 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/15 19:17:17 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/24 16:45:57 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
 
-int	ft_strlenL(char *str)
+int	ft_strlen_l(char *str)
 {
 	int	i;
 
@@ -80,7 +80,7 @@ int	ft_putnbrbase(unsigned int num, char *base)
 	int				temp;
 
 	out = 0;
-	length = ft_strlenL(base);
+	length = ft_strlen_l(base);
 	if (num >= length)
 	{
 		out = ft_putnbrbase(num / length, base);
@@ -101,7 +101,7 @@ int	ft_putnbrbaselong(unsigned long num, char *base)
 
 	temp = 0;
 	out = 0;
-	length = ft_strlenL(base);
+	length = ft_strlen_l(base);
 	if (num >= length)
 	{
 		temp = temp + ft_putnbrbaselong(num / length, base);

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:30:50 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/15 19:16:53 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/24 16:45:15 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,15 +66,15 @@ void			ft_lstclear(t_list **lst, void (*del)(void *));
 void			ft_lstiter(t_list *lst, void (*f)(void *));
 t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
 					void (*del)(void *));
-int	ft_printf(const char *format, ...);
-int	ft_putchar(char c);
-int	ft_send(const char format, va_list *args);
-int	ft_putstr(char *str);
-int	ft_putnbr(int nb);
-int	ft_putnbrbase(unsigned int num, char *base);
-int	ft_putunsigned(unsigned int nb);
-int	ft_strlenL(char *str);
-int	ft_putnbrbaselong(unsigned long num, char *base);
-int	ft_printadress(void *ptr);
+int				ft_printf(const char *format, ...);
+int				ft_putchar(char c);
+int				ft_send(const char format, va_list *args);
+int				ft_putstr(char *str);
+int				ft_putnbr(int nb);
+int				ft_putnbrbase(unsigned int num, char *base);
+int				ft_putunsigned(unsigned int nb);
+int				ft_strlen_l(char *str);
+int				ft_putnbrbaselong(unsigned long num, char *base);
+int				ft_printadress(void *ptr);
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 17:02:57 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/20 17:48:45 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 16:49:31 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,8 +27,11 @@ void	rotate(t_node **stack)
 	first->next = NULL;
 	last->next = first;
 }
-// first = premier noeud de la chaine, positionné au premier noeud de stack pour le stocker.
-// On utilise last pour se positioner au dernier noeud, on détache le premier et on le place après last.
+// first = premier noeud de la chaine,
+// positionné au premier noeud de stack pour le stocker.
+// On utilise last pour se positioner au dernier noeud,
+// on détache le premier et on le place après last.
+
 void	ra(t_node **a)
 {
 	rotate(a);
@@ -40,6 +43,7 @@ void	rb(t_node **b)
 	rotate(b);
 	ft_putstr_fd("rb\n", 1);
 }
+
 void	rr(t_node **a, t_node **b)
 {
 	rotate(a);

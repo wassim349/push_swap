@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:16:39 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/21 19:21:56 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 16:50:12 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,10 @@ int	get_strategy(char *arg)
 		return (STRATEGY_MEDIUM);
 	if (ft_strncmp(arg, "--complex", 10) == 0)
 		return (STRATEGY_COMPLEX);
-	print_error(NULL	, NULL);
+	print_error(NULL, NULL);
 	return (-1);
 }
+
 void	run_algo(t_node **a, t_node **b, int strategy)
 {
 	double	disorder;

@@ -6,24 +6,11 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/21 19:24:12 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/24 16:49:41 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-// int	main(int ac, char **av)
-// {
-// 	t_list	**stack;
-// 	size_t	len;
-
-// 	if (!stack || ac < 0)
-// 		return (0);
-// 	create_stack()
-// 	len = lst_size(stack);
-// 	// run_algo(&stack, av[1]);
-// 	return (0);
-// }
 
 int	main(int ac, char **av)
 {
