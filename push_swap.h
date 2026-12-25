@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 17:11:37 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/24 16:51:33 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 14:52:19 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ int		check_input(char **args);
 double	compute_disorder(t_node *head);
 t_node	*new_node(int n);
 void	add_back(t_node **stack, t_node *new);
-t_node	*create_stack(int ac, char **av);
+t_node	*create_stack(char **args);
 void	print_error(t_node **a, t_node **b);
 long	ft_atol(const char *str);
 int		get_strategy(char *arg);

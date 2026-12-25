@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/24 15:37:16 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 14:56:20 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	give_index(t_node **stack, int size)
 
 	while (size > 0)
 	{
-		current = stack;
+		current = *stack;
 		max_node = NULL;
 		max_value = INT_MIN;
 		while (current)
@@ -68,25 +68,23 @@ void	add_back(t_node **stack, t_node *new)
 	current->next = new;
 }
 
-t_node	*create_stack(int ac, char **av)
+t_node	*create_stack(char **args)
 {
 	t_node	*stack;
 	t_node	*node;
 	long	n;
-	int		i;
 
 	stack = NULL;
-	i = 1;
-	while (i < ac)
+	while (args > 0)
 	{
-		n = ft_atol(av[i]);
+		n = ft_atol(args);
 		if (n < INT_MIN || n > INT_MAX)
 			print_error(&stack, NULL);
 		node = new_node((int)n);
 		if (!node)
 			print_error(&stack, NULL);
 		add_back(&stack, node);
-		i++;
+		args--;
 	}
 	give_index(stack, ft_lstsize(stack));
 	return (stack);

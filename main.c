@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/24 20:42:19 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 14:54:45 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,16 +15,19 @@
 int	main(int ac, char **av)
 {
 	t_node	*stack_a;
-	t_node	*stack_b;
+	// t_node	*stack_b;
+	char	**args;
 
 	if (ac < 2)
 		return (0);
-	if (ac = 2)
-		ft_split(av, ' ');
-	if (!check_input(av))
+	if (ac == 2)
+		args = ft_split(av[1], ' ');
+	else
+		args = av + 1;
+	if (!check_input(args))
 		print_error(NULL, NULL);
-	stack_a = create_stack(ac, av);
-	stack_b = NULL;
+	stack_a = create_stack(args);
+	// stack_b = NULL;
 	while (stack_a != NULL)
 	{
 		printf("%i\n", stack_a->value);
