@@ -6,20 +6,35 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 17:41:39 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 20:02:04 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	sort_three(t_node **a)
+int	find_min(t_node *stack)
 {
-	if (!is_sorted(*a))
+	int	min;
+
+	min = stack->index;
+	while (stack)
 	{
-		if ((*a)->index < (*a)->next->index)
-		{
-			
-		}
+		if (stack->index < min)
+			min = stack->index;
+		stack = stack->next;
+	}
+	return (min);
+}
+
+void	move_to_top(t_node **stack, int min, int size)
+{
+	while (min > 0)
+	{
+		if (min > size / 2)
+			rra(stack);
+		else
+			ra(stack);
+		min--;
 	}
 }
 

@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 17:40:03 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 19:37:24 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ int	main(int ac, char **av)
 	stack_b = NULL;
 	// while (stack_a != NULL)
 	// {
-	// 	ft_printf("%i\n", stack_a->value);
+	// 	ft_printf("%i\n%i\n", stack_a->value, stack_a->index);
 	// 	stack_a = stack_a->next;
 	// }
 	if (!is_sorted(stack_a))
