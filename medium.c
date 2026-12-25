@@ -6,7 +6,14 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:43:05 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/17 00:43:06 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/25 17:08:35 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "push_swap.h"
+
+void	medium_algo(t_node **a, t_node **b)
+{
+	(void)a;
+	(void)b;
+}

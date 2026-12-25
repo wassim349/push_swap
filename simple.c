@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 16:47:53 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/25 17:07:13 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	sort_three(t_node **a)
 {
-	if (!is_sorted(a))
+	if (!is_sorted(*a))
 	{
 			if ((*a)->index < (*a)->next->index)
 			{}

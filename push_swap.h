@@ -6,7 +6,7 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 17:11:37 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/25 16:53:00 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/25 17:17:14 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,6 +72,8 @@ void	rrr(t_node **a, t_node **b);
 void	simple_algo(t_node **a, t_node **b);
 int	is_sorted(t_node *stack);
 void	free_stack(t_node **stack);
-int	stack_size(t_node *stack);
+int	stack_size(t_node *stack);void	medium_algo(t_node **a, t_node **b);
+void	medium_algo(t_node **a, t_node **b);
+void	complex_algo(t_node **a, t_node **b);
 
 #endif

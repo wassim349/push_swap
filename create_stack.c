@@ -6,24 +6,11 @@
 /*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/25 16:46:34 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/25 17:17:47 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
-int	stack_size(t_node *node)
-{
-	int	size;
-
-	size = 0;
-	while (node)
-	{
-		size++;
-		node = node->next;
-	}
-	return (size);
-}
 
 void	give_index(t_node *stack, int size)
 {
@@ -88,7 +75,7 @@ t_node	*create_stack(char **args)
 	long	n;
 
 	stack = NULL;
-	while (*args > 0)
+	while (*args)
 	{
 		n = ft_atol(*args);
 		if (n < INT_MIN || n > INT_MAX)

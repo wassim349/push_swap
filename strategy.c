@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   strategy.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:16:39 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 16:53:40 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 17:07:28 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,7 +41,7 @@ void	run_algo(t_node **a, t_node **b, int strategy)
 			strategy = STRATEGY_COMPLEX;
 	}
 	if (strategy == STRATEGY_SIMPLE)
-		simple_algo(a);
+		simple_algo(a, b);
 	else if (strategy == STRATEGY_MEDIUM)
 		medium_algo(a, b);
 	else if (strategy == STRATEGY_COMPLEX)
