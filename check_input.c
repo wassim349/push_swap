@@ -16,6 +16,8 @@ int	is_sorted(t_node *stack)
 {
 	t_node	*tmp;
 
+	if (!stack || !stack->next)
+		return (1);
 	tmp = stack;
 	while (tmp->next)
 	{

@@ -12,7 +12,20 @@
 
 #include "push_swap.h"
 
-void	give_index(t_node **stack, int size)
+int	stack_size(t_node *node)
+{
+	int	size;
+
+	size = 0;
+	while (node)
+	{
+		size++;
+		node = node->next;
+	}
+	return (size);
+}
+
+void	give_index(t_node *stack, int size)
 {
 	t_node	*current;
 	t_node	*max_node;
@@ -20,7 +33,7 @@ void	give_index(t_node **stack, int size)
 
 	while (size > 0)
 	{
-		current = *stack;
+		current = stack;
 		max_node = NULL;
 		max_value = INT_MIN;
 		while (current)
@@ -73,6 +86,7 @@ t_node	*create_stack(char **args)
 	t_node	*stack;
 	t_node	*node;
 	long	n;
+	int		i;
 
 	stack = NULL;
 	while (*args > 0)

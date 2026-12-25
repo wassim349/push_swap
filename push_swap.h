@@ -48,6 +48,8 @@ double	compute_disorder(t_node *head);
 t_node	*new_node(int n);
 void	add_back(t_node **stack, t_node *new);
 t_node	*create_stack(char **args);
+int		is_sorted(t_node *stack);
+int		stack_size(t_node *node);
 void	print_error(t_node **a, t_node **b);
 long	ft_atol(const char *str);
 int		get_strategy(char *arg);
