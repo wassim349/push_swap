@@ -86,7 +86,6 @@ t_node	*create_stack(char **args)
 	t_node	*stack;
 	t_node	*node;
 	long	n;
-	int		i;
 
 	stack = NULL;
 	while (*args > 0)
@@ -100,6 +99,6 @@ t_node	*create_stack(char **args)
 		add_back(&stack, node);
 		args++;
 	}
-	give_index(&stack, stack_size(stack));
+	give_index(stack, stack_size(stack));
 	return (stack);
 }
