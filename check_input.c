@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   check_input.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 01:33:22 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/18 21:43:11 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 16:47:01 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,7 +49,7 @@ int	check_double(char **args)
 	int	i;
 	int	j;
 
-	i = 1;
+	i = 0;
 	while (args[i])
 	{
 		j = i + 1;
@@ -69,7 +69,7 @@ int	check_input(char **args)
 	int		i;
 	long	n;
 
-	i = 1;
+	i = 0;
 	while (args[i])
 	{
 		if (!is_num(args[i]))

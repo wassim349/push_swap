@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 17:11:37 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/25 14:52:19 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 16:53:00 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,5 +67,9 @@ void	rev_rotate(t_node **stack);
 void	rra(t_node **a);
 void	rrb(t_node **b);
 void	rrr(t_node **a, t_node **b);
+void	simple_algo(t_node **a, t_node **b);
+int	is_sorted(t_node *stack);
+void	free_stack(t_node **stack);
+int	stack_size(t_node *stack);
 
 #endif

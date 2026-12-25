@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   create_stack.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 00:07:26 by ketahir           #+#    #+#             */
-/*   Updated: 2026/12/25 14:56:20 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 16:46:34 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,17 +75,17 @@ t_node	*create_stack(char **args)
 	long	n;
 
 	stack = NULL;
-	while (args > 0)
+	while (*args > 0)
 	{
-		n = ft_atol(args);
+		n = ft_atol(*args);
 		if (n < INT_MIN || n > INT_MAX)
 			print_error(&stack, NULL);
 		node = new_node((int)n);
 		if (!node)
 			print_error(&stack, NULL);
 		add_back(&stack, node);
-		args--;
+		args++;
 	}
-	give_index(stack, ft_lstsize(stack));
+	give_index(&stack, stack_size(stack));
 	return (stack);
 }

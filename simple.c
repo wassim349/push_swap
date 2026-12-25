@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/24 21:01:00 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 16:47:53 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,12 +21,12 @@ void	sort_three(t_node **a)
 	}
 }
 
-void	algo_simple(t_node **a, t_node **b)
+void	simple_algo(t_node **a, t_node **b)
 {
 	int	size;
 
 	(void)b;
-	size = ft_lstsize(*a);
+	size = stack_size(*a);
 	if (size == 2)
 	{
 		if ((*a)->index > (*a)->next->index)
