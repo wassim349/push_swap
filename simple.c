@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 20:02:04 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/27 20:50:51 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,29 +26,64 @@ int	find_min(t_node *stack)
 	return (min);
 }
 
-void	move_to_top(t_node **stack, int min, int size)
+int	find_min_pos(t_node *stack, int min)
 {
-	while (min > 0)
+	int pos;
+
+	pos = 0;
+	while (stack)
 	{
-		if (min > size / 2)
-			rra(stack);
-		else
+		if (stack->index == min)
+			return (pos);
+		stack = stack->next;
+		pos++;
+	}
+	return (-1);
+}
+
+void	move_to_top(t_node **stack, int pos, int size)
+{
+	if (pos <= size / 2)
+	{
+		while (pos > 0)
+		{
 			ra(stack);
-		min--;
+			pos--;
+		}
+	}
+	else
+	{
+		while (pos < size)
+		{
+			rra(stack);
+			pos++;
+		}
 	}
 }
 
 void	simple_algo(t_node **a, t_node **b)
 {
+	int	min;
+	int	pos;
 	int	size;
 
-	(void)b;
 	size = stack_size(*a);
 	if (size == 2)
 	{
 		if ((*a)->index > (*a)->next->index)
 			sa(a);
 	}
-	else if (size == 3)
-		sort_three(a);
+	else
+	{
+		while (*a)
+		{
+			size = stack_size(*a);
+			min = find_min(*a);
+			pos = find_min_pos(*a, min);
+			move_to_top(a, pos, size);
+			pb(a, b);
+		}
+		while (*b)
+			pa(a, b);
+	}
 }
