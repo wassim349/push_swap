@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/27 20:50:51 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/28 16:58:08 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ int	find_min(t_node *stack)
 
 int	find_min_pos(t_node *stack, int min)
 {
-	int pos;
+	int	pos;
 
 	pos = 0;
 	while (stack)
