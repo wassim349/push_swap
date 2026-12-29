@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/28 21:41:13 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/29 14:02:23 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,10 +40,16 @@ int	main(int ac, char **av)
 				args = av + 2;
 		}
 		else if (ac == 2)
+		{
 			args = ft_split(av[1], ' ');
+			strat = 1;
+		}
 		else
+		{
 			args = av + 1;
-		if (!check_input(args) )
+			strat = 1;
+		}
+		if (!check_input(args))
 			print_error(NULL, NULL);
 		stack_a = create_stack(args);
 		stack_b = NULL;
