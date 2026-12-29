@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/27 13:41:53 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/28 16:58:08 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,44 +26,64 @@ int	find_min(t_node *stack)
 	return (min);
 }
 
-void	move_to_top(t_node **stack, int min, int size)
+int	find_min_pos(t_node *stack, int min)
 {
-	while (min > 0)
+	int	pos;
+
+	pos = 0;
+	while (stack)
 	{
-		if (min > size / 2)
-			rra(stack);
-		else
-			ra(stack);
-		min--;
+		if (stack->index == min)
+			return (pos);
+		stack = stack->next;
+		pos++;
 	}
+	return (-1);
 }
 
-void	sort_three(t_node **a)
+void	move_to_top(t_node **stack, int pos, int size)
 {
-	int	first;
-	int	second;
-
-	first = (*a)->index;
-	second = (*a)->index;
-	if (first == 3)
-		ra(a);
-	else if (second == 3)
-		rra(a);
-	if (!is_sorted(*a))
-		sa(a);
+	if (pos <= size / 2)
+	{
+		while (pos > 0)
+		{
+			ra(stack);
+			pos--;
+		}
+	}
+	else
+	{
+		while (pos < size)
+		{
+			rra(stack);
+			pos++;
+		}
+	}
 }
 
 void	simple_algo(t_node **a, t_node **b)
 {
+	int	min;
+	int	pos;
 	int	size;
 
-	(void)b;
 	size = stack_size(*a);
 	if (size == 2)
 	{
 		if ((*a)->index > (*a)->next->index)
 			sa(a);
 	}
-	else if (size == 3)
-		sort_three(a);
+	else
+	{
+		while (*a)
+		{
+			size = stack_size(*a);
+			min = find_min(*a);
+			pos = find_min_pos(*a, min);
+			move_to_top(a, pos, size);
+			pb(a, b);
+		}
+		while (*b)
+			pa(a, b);
+	}
 }

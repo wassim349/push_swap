@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 05:31:07 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/24 15:54:04 by wgourmat         ###   ########.fr       */
+/*   Updated: 2026/12/29 14:03:00 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,8 @@ void	push(t_node **src, t_node **dest)
 
 	if (!src || !*src)
 		return ;
-	node = *src; // node = 1er node de src
-	*src = node->next; // src commence au suivant
+	node = *src;
+	*src = node->next;
 	node->next = *dest;
 	*dest = node;
 }
