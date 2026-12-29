@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 19:37:24 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/27 13:29:14 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ int	main(int ac, char **av)
 	// 	stack_a = stack_a->next;
 	// }
 	if (!is_sorted(stack_a))
-		run_algo(stack_a, stack_b, get_strategy(stack_a));
+		run_algo(&stack_a, &stack_b, STRATEGY_SIMPLE);
 	free_stack(&stack_a);
 	free_stack(&stack_b);
 	return (0);

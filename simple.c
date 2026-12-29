@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
+/*   By: wgourmat <wgourmat@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 00:42:25 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/25 20:02:04 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/27 13:41:53 by wgourmat         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,6 +36,21 @@ void	move_to_top(t_node **stack, int min, int size)
 			ra(stack);
 		min--;
 	}
+}
+
+void	sort_three(t_node **a)
+{
+	int	first;
+	int	second;
+
+	first = (*a)->index;
+	second = (*a)->index;
+	if (first == 3)
+		ra(a);
+	else if (second == 3)
+		rra(a);
+	if (!is_sorted(*a))
+		sa(a);
 }
 
 void	simple_algo(t_node **a, t_node **b)
