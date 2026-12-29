@@ -6,7 +6,7 @@
 /*   By: ketahir <ketahir@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 22:46:52 by wgourmat          #+#    #+#             */
-/*   Updated: 2026/12/29 15:44:05 by ketahir          ###   ########lyon.fr   */
+/*   Updated: 2026/12/29 15:53:24 by ketahir          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,12 +42,12 @@ int	main(int ac, char **av)
 		else if (ac == 2)
 		{
 			args = ft_split(av[1], ' ');
-			strat = 1;
+			strat = STRATEGY_ADAPTIVE;
 		}
 		else
 		{
 			args = av + 1;
-			strat = 1;
+			strat = STRATEGY_ADAPTIVE; //dans l'idée c'est ça mais le adaptive marche pas jsp prq
 		}
 		if (!check_input(args))
 			print_error(NULL, NULL);
